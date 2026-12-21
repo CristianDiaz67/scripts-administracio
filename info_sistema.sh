@@ -12,4 +12,4 @@ echo "=== ÚS DE DISC DE PARTICIÓ ==="
 df -h/
 
 echo "=== ÚS DE LA MEMÒRIA RAM ==="
-fre -h
+free -h
