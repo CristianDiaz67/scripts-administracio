@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "=== INFORMACIÓ DE LA MÀQUINA ==="
+echo "=== INFORMACIÓ DE LA MÀQUINA - PROPIETARI ==="
 hostname
 uname -a
 
